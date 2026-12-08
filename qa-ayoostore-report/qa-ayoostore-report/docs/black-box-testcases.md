@@ -5,18 +5,18 @@
 | ID | Fitur | Teknik | Langkah | Hasil diharapkan | Hasil aktual | Status |
 |---|---|---|---|---|---|---|
 | BB-01 | Beranda | Fungsional | Buka `/` | Halaman termuat, menu dan produk tampil | BErhasil |  DIJALANKAN |
-| BB-02 | Registrasi | EP valid | Isi semua field dengan data fiktif valid | Akun terbuat / pesan sukses | BElum | BELUM DIJALANKAN |
-| BB-03 | Registrasi | EP tidak valid | Email tanpa `@` | Ditolak dengan pesan jelas | BElum | BELUM DIJALANKAN |
-| BB-04 | Registrasi | EP kosong | Kirim form kosong | Pesan wajib isi tiap field | BElum` | BELUM DIJALANKAN |
-| BB-05 | Registrasi | BVA password | Password panjang minimum-1, minimum, minimum+1 (`[VERIFIKASI]` aturan panjang) | Sesuai aturan situs | BElum | BELUM DIJALANKAN |
-| BB-06 | Registrasi | Duplikat | Daftar dengan email yang sama dua kali | Ditolak, pesan jelas | BElum | BELUM DIJALANKAN |
-| BB-07 | Login | EP valid | Login dengan akun uji | Masuk ke akun | BElum |  DIJALANKAN |
-| BB-08 | Login | EP tidak valid | Password salah | Ditolak, tidak membocorkan apakah email terdaftar | BElum |  DIJALANKAN |
-| BB-09 | Login | Kosong | Kirim form kosong | Pesan wajib isi | BElum |  DIJALANKAN |
-| BB-10 | Lupa password | Fungsional | Isi email akun uji | Pesan/email reset terkirim | Belum | BElum DIJALANKAN |
+| BB-02 | Registrasi | EP valid | Isi semua field dengan data fiktif valid | Akun terbuat / pesan sukses | Berhasil | DIJALANKAN |
+| BB-03 | Registrasi | EP tidak valid | Email tanpa `@` | Ditolak dengan pesan jelas | Berhasil | DIJALANKAN |
+| BB-04 | Registrasi | EP kosong | Kirim form kosong | Pesan wajib isi tiap field | Berhasil | DIJALANKAN |
+| BB-05 | Registrasi | BVA password | Password panjang minimum-1, minimum, minimum+1 (aturan panjang) | Sesuai aturan situs | BErhasil | DIJALANKAN |
+| BB-06 | Registrasi | Duplikat | Daftar dengan email yang sama dua kali | Ditolak, pesan jelas | BErhasil | DIJALANKAN |
+| BB-07 | Login | EP valid | Login dengan akun uji | Masuk ke akun | BErhasil |  DIJALANKAN |
+| BB-08 | Login | EP tidak valid | Password salah | Ditolak, tidak membocorkan apakah email terdaftar | BErhasil |  DIJALANKAN |
+| BB-09 | Login | Kosong | Kirim form kosong | Pesan wajib isi | Berhasil |  DIJALANKAN |
+| BB-10 | Lupa password | Fungsional | Isi email akun uji | Pesan/email reset terkirim | BErhasil |  DIJALANKAN |
 | BB-11 | Pencarian | EP ada | Cari kata produk umum | Hasil relevan | Berhasil |  DIJALANKAN |
-| BB-12 | Pencarian | EP tidak ada | Cari string acak | Pesan tidak ada hasil, tanpa error | BErhasil` | BELUM DIJALANKAN |
-| BB-13 | Pencarian | BVA kosong | Kirim pencarian kosong | Ditangani tanpa error | Menampilkan semua produk tanpa error (dilaporkan penguji, 28 Nov 2026; screenshot menyusul) | DIJALANKAN |
+| BB-12 | Pencarian | EP tidak ada | Cari string acak | Pesan tidak ada hasil, tanpa error | BErhasil` |  DIJALANKAN |
+| BB-13 | Pencarian | BVA kosong | Kirim pencarian kosong | Ditangani tanpa error | Menampilkan semua produk tanpa error  | DIJALANKAN |
 | BB-14 | Katalog | Fungsional | Buka halaman detail produk | Nama, harga, gambar, deskripsi tampil | BErhasil | DIJALANKAN |
 | BB-15 | Keranjang | Fungsional | Tambah produk, ubah jumlah, hapus | Total harga ikut berubah benar | BErhasil | DIJALANKAN |
 | BB-16 | Keranjang | BVA jumlah | Jumlah 0, 1, batas stok yang tertera di halaman produk (mis. 17 dan 18 pada RAPOO M300), angka sangat besar, negatif | Ditolak atau dibatasi dengan wajar | Berhasil | DIJALANKAN |
