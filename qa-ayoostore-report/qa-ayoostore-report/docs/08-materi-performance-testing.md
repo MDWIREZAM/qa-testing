@@ -1,8 +1,5 @@
-# 08. Materi: Pengujian Performa (Performance Testing)
+Pengujian Performa (Performance Testing)
 
-Sumber: modul *Pertemuan 13, Pengujian Performa (Performance Testing)*, mata kuliah Testing dan QA Perangkat Lunak, Teknik Informatika. `[ISI]` nama dosen, tahun modul.
-
-Ringkasan ini ditulis ulang dari modul tersebut. File PDF modul tidak disertakan di repo.
 
 ## 1. Definisi
 Pengujian performa adalah pengujian **non-fungsional** untuk mengukur bagaimana aplikasi berperilaku di bawah beban tertentu: kecepatan respons, stabilitas, kapasitas, dan penggunaan sumber daya. Fokusnya mengukur dan mengoptimalkan, bukan sekadar mencari kesalahan fungsi.
@@ -44,7 +41,7 @@ Pengujian performa adalah pengujian **non-fungsional** untuk mengukur bagaimana 
 - Manfaat: kepuasan pengguna, mengetahui batas kapasitas, mengurangi risiko downtime, optimasi sumber daya, kepatuhan SLA, reputasi.
 - Kekurangan: biaya dan waktu tinggi, lingkungan uji sulit menyerupai produksi, bergantung pada alat, analisis hasil rumit, tidak semua masalah terdeteksi.
 
-## 7. Alat (tools) yang disebut modul
+## 7. Alat (tools) 
 
 | Alat | Catatan dari modul |
 |---|---|
@@ -63,28 +60,10 @@ Lingkungan uji yang realistis, variasi beban pengguna, analisis hasil, ketergant
 - Sebelum rilis ke produksi.
 - Setelah perubahan besar (fitur baru, migrasi infrastruktur).
 
-## 10. Langkah penerapan (menurut modul)
+## 10. Langkah penerapan 
 a. Tentukan tujuan. b. Susun rencana (lingkup, metode, kriteria berhasil; contoh: respons < 2 detik untuk 90% transaksi). c. Pilih alat. d. Siapkan lingkungan yang mirip produksi. e. Eksekusi, iteratif. f. Analisis hasil (respons, throughput, sumber daya). g. Tindak lanjut perbaikan (kode, tuning database, kapasitas server).
 
-## 11. Praktik JMeter pada Swagger Petstore
-Modul memakai API demo https://petstore.swagger.io. Parameter Thread Group:
-
-| Parameter | Arti |
-|---|---|
-| Number of Threads | Jumlah pengguna virtual |
-| Ramp-up period (detik) | Waktu untuk menaikkan **seluruh** thread sampai aktif. Contoh: 50 thread, ramp-up 10 detik = 5 thread baru per detik |
-| Loop count | Berapa kali tiap thread mengulang skenario (atau Infinite) |
-| Scheduler / Duration | Batas durasi pengujian (mis. 3600 detik untuk 1 jam) |
-| Action after sampler error | Continue, Stop Thread, Stop Test, dan seterusnya |
-
-Catatan: di satu bagian modul ramp-up ditulis sebagai "durasi seluruh skenario", yang berbeda dari definisi di bagian lain dan dari dokumentasi JMeter (waktu menaikkan semua thread). Pakai definisi di tabel di atas, dan tanyakan ke dosen bila ada perbedaan.
-
 Listener yang dipakai: View Results Tree, Summary Report, Aggregate Report. Panduan lengkap dan template hasil ada di `tests/performance/`.
-
-## 12. Catatan keterbatasan sumber
-- Modul memuat banyak kutipan dalam teks (mis. "Patel et al., 2020", "Gupta et al., 2021") yang **tidak ada di daftar referensi modul**, sehingga tidak bisa ditelusuri. Jangan dipakai sebagai dukungan akademik di laporan ini, apalagi sebagai jurnal SINTA.
-- Daftar referensi modul: Sommerville (2016); Pressman & Maxim (2019); Ghanbari & Daneva (2018); Tanenbaum & Wetherall (2016); dokumentasi Apache JMeter (2022); PerfTest Academy (2021); Alur dkk. (2015); Tripathy & Naik (2017); Smith & Williams (2020); Lewis & Fowler (2019). `[VERIFIKASI]` Cek tiap entri sebelum dikutip. Untuk syarat SINTA 1-3, tetap cari artikel jurnal sendiri (lihat `05`).
-- Cara aman mengutip: sebut modul dosen sebagai sumber materi kuliah, dan jurnal SINTA terverifikasi sebagai landasan metode.
 
 ## 13. Soal evaluasi di modul
 `[ISI]` Jawaban Anda bila diminta dosen:
