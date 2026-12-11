@@ -64,11 +64,3 @@ Lingkungan uji yang realistis, variasi beban pengguna, analisis hasil, ketergant
 a. Tentukan tujuan. b. Susun rencana (lingkup, metode, kriteria berhasil; contoh: respons < 2 detik untuk 90% transaksi). c. Pilih alat. d. Siapkan lingkungan yang mirip produksi. e. Eksekusi, iteratif. f. Analisis hasil (respons, throughput, sumber daya). g. Tindak lanjut perbaikan (kode, tuning database, kapasitas server).
 
 Listener yang dipakai: View Results Tree, Summary Report, Aggregate Report. Panduan lengkap dan template hasil ada di `tests/performance/`.
-
-## 13. Soal evaluasi di modul
-`[ISI]` Jawaban Anda bila diminta dosen:
-1. Menentukan jenis pengujian performa untuk e-commerce yang akan meluncurkan diskon besar.
-2. Dampak tidak melakukan endurance testing pada aplikasi perbankan.
-3. Langkah spike testing pada aplikasi transportasi online saat acara besar.
-4. Penyebab performa turun di jam sibuk padahal load testing sudah dilakukan.
-5. Rencana pengujian performa untuk aplikasi streaming video.
