@@ -7,6 +7,9 @@
 | Black box fungsional (BB) | 21 | 21 | 0 | Selesai, berdasarkan status di `../03-kasus-uji/test-cases-manual.md` |
 | Black box non-fungsional (NF) | 5 | 0 | 5 | Dijalankan 12 Des 2026: 4 sebagian, 1 gagal terhadap target usulan |
 | Otomatis (Playwright) | 4 | 3 | 1 | AT-02 gagal: waktu muat 11.428 ms > batas 10.000 ms |
+| Performa (JMeter) | 3 skenario | 0 | 3 belum berhasil | Plan siap; percobaan 12 Des 2026 gagal 100% karena koneksi TCP JMeter terblokir lingkungan eksekusi, perlu run ulang |
+
+Pengujian performa JMeter belum menghasilkan angka yang valid: plan baseline dan load test Swagger Petstore serta pengukuran satu pengguna ayoostore.id sudah disiapkan di `../05-otomasi/jmeter/`, tetapi percobaan eksekusi 12 Desember 2026 gagal seluruhnya karena lingkungan eksekusi memblokir koneksi TCP proses Java. Hasil performa baru dapat disimpulkan setelah run ulang dari lingkungan yang mengizinkan koneksi JMeter.
 
 ## Defect yang ditemukan
 
