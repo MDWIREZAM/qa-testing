@@ -1,6 +1,9 @@
-# 04. Wawancara QA/Tester Profesional
+# Wawancara QA/Tester Profesional
+
 
 Syarat: narasumber QA/tester dengan pengalaman **minimal 3 tahun**, wawancara online atau offline.
+
+
 
 
 ## Data narasumber
@@ -16,7 +19,3 @@ Syarat: narasumber QA/tester dengan pengalaman **minimal 3 tahun**, wawancara on
 4. Tools otomasi apa yang dipakai (Selenium, Playwright, Cypress, dll.) dan kenapa?
 5. Bagaimana menentukan prioritas test case dan kriteria lulus?
 6. Kesalahan umum penguji pemula?
-7. Pendapat Anda atas test plan di repo ini (`03`)? Apa yang kurang?
-
-## Hasil
-`[ISI]` Ringkasan jawaban, bukti (rekaman/transkrip dengan izin), dan bagaimana masukan dipakai memperbaiki rencana.
