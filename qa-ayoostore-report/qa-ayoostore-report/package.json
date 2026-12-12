@@ -1,10 +1,11 @@
 {
-  "name": "qa-laravelio-automation",
+  "name": "qa-ayoostore-automation",
   "private": true,
   "scripts": {
     "test": "playwright test"
   },
   "devDependencies": {
     "@playwright/test": "^1.48.0"
-  }
+  },
+  "description": "Smoke test Playwright untuk ayoostore.id (hanya membaca halaman publik)"
 }
