@@ -1,5 +1,5 @@
 // Smoke test ringan, hanya membaca halaman publik. Tidak membuat akun, tidak mengirim form.
-// Jalankan HANYA setelah ada izin pemilik.
+// Akses halaman publik setara pengguna biasa, rate rendah. Tanpa uji beban/keamanan/pembayaran.
 // Install: npm install && npx playwright install
 // Jalankan: npm test
 const { test, expect } = require('@playwright/test');
